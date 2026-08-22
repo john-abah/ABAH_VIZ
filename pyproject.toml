@@ -1,0 +1,19 @@
+[project]
+name = "ABAH_VIZ"
+version = "1.0.0"
+dependencies = [
+  "autogen-agentchat==0.7.5",
+  "autogen-core==0.7.5",
+  "autogen-ext==0.7.5",
+  "ollama==0.6.2",
+  "opencv-python==5.0.0.93",
+  "pillow==12.3.0",
+  "tiktoken"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+abah_viz = "abah_viz.main:ABAH_VIZ"
