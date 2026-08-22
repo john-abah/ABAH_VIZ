@@ -94,4 +94,4 @@ This project utilizes an agentic workflow powered by local LLMs/VLMs (such as **
 ## ☕ Buy Me a Coffee
 
 If you found this project helpful, feel free to support:
-- [Buy Me a Coffee Link / Placeholder]
+- [[Buy Me a Coffee Link / Placeholder]](https://buymeacoffee.com/johnabah)
