@@ -89,3 +89,9 @@ This project utilizes an agentic workflow powered by local LLMs/VLMs (such as **
 - **Email:** [john.abah@stud.hshl.de](mailto:john.abah@stud.hshl.de)
 - **LinkedIn:** [John Abah](https://www.linkedin.com/in/john-abah-311ab233a/)
 
+---
+
+## ☕ Buy Me a Coffee
+
+If you found this project helpful, feel free to support:
+- [Buy Me a Coffee Link / Placeholder]
